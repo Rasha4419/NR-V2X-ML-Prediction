@@ -1,0 +1,13 @@
+KPI,Model,test,statistic,p_value,significant_05,significant_01
+throughput_D2D_mean,Random Forest,Wilcoxon signed-rank,0.0,0.0625,False,False
+throughput_D2D_mean,Gradient Boost,Wilcoxon signed-rank,0.0,0.0625,False,False
+throughput_D2D_mean,Ridge,Wilcoxon signed-rank,1.0,0.125,False,False
+throughput_D2D_mean,Elastic Net,Wilcoxon signed-rank,3.0,0.3125,False,False
+delay_D2D_mean,Random Forest,Wilcoxon signed-rank,0.0,0.0625,False,False
+delay_D2D_mean,Gradient Boost,Wilcoxon signed-rank,5.0,0.625,False,False
+delay_D2D_mean,Ridge,Wilcoxon signed-rank,3.0,0.3125,False,False
+delay_D2D_mean,Elastic Net,Wilcoxon signed-rank,6.0,0.8125,False,False
+pdr,Random Forest,Wilcoxon signed-rank,2.0,0.1875,False,False
+pdr,Gradient Boost,Wilcoxon signed-rank,3.0,0.3125,False,False
+pdr,Ridge,Wilcoxon signed-rank,0.0,0.0625,False,False
+pdr,Elastic Net,Wilcoxon signed-rank,0.0,0.0625,False,False

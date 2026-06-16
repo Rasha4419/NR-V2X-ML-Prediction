@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.idea/
+.vscode/
+
+# Large raw data (host on Zenodo if too large for GitHub)
+# density_*_raw.csv
+
+# OS
+.DS_Store
+Thumbs.db

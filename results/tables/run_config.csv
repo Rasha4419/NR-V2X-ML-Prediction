@@ -1,0 +1,6 @@
+Key,Value
+RAW_DATA_DIR,.
+AREA_KM2,0.16
+PREPROCESSING,Per-split + SimpleImputer
+DATA_SOURCE,OMNeT++ raw vector files
+DELAY_VECTOR,"rlcDelayD2D:vector (variance [0.005, 0.056] s)"
